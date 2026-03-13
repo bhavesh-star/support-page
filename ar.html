@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة والدعم - CalorAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        window.FontAwesomeConfig = { autoReplaceSvg: 'nest' };
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#FF6B00',
+                            dark: '#111111',
+                            gray: '#F5F5F7',
+                            text: '#1F2937'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            -webkit-font-smoothing: antialiased; 
+        }
+        ::-webkit-scrollbar { 
+            display: none; 
+        }
+        .accordion-content { 
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out; 
+            max-height: 0; 
+            opacity: 0; 
+            overflow: hidden; 
+        }
+        .accordion-open .accordion-content { 
+            max-height: 500px; 
+            opacity: 1; 
+        }
+        .accordion-icon { 
+            transition: transform 0.3s ease; 
+        }
+        .accordion-open .accordion-icon { 
+            transform: rotate(180deg); 
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-text">
+    <header class="border-b border-gray-100 py-4 px-6">
+        <div class="max-w-md mx-auto flex items-center justify-center">
+            <img src="https://images.clickfunnels.com/cdn-cgi/image/width=1000px,fit=scale-down,f=auto,q=5/https://statics.myclickfunnels.com/workspace/vzYWgQ/image/15451094/file/bdabb1ead451f9fae8df8e41a1136dd1.png" alt="شعار CalorAI" class="h-12 w-auto">
+        </div>
+    </header>
+
+    <main class="pt-12 pb-10 px-6 max-w-md mx-auto w-full">
+        <section id="faq-list" class="mb-12">
+            <div class="mb-8 text-center">
+                <h1 class="text-4xl font-bold text-gray-900 mb-3">الأسئلة الشائعة</h1>
+                <p class="text-gray-700 text-sm">إجابات سريعة على الأسئلة الشائعة</p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">هل الفترة التجريبية المجانية مجانية حقاً؟ كيف يمكنني الإلغاء إذا لم أرغب في الاستمرار؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            نعم، الفترة التجريبية المجانية لمدة 7 أيام مجانية تماماً! ستتمكن من الوصول إلى جميع الميزات، وسنرسل لك تذكيراً عبر WhatsApp قبل يوم واحد من انتهاء الفترة التجريبية حتى يكون من السهل جداً الإلغاء إذا لم تكن مناسبة لك. سنرسل لك رابطاً للإلغاء. لا توجد رسوم خفية، ولا مفاجآت!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">ما مدى دقة CalorAI؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            نحن نستخدم قاعدة بيانات الأغذية التابعة لوزارة الزراعة الأمريكية (USDA) إلى جانب مجموعة من المصادر الموثوقة الأخرى لتقدير القيم الغذائية لكل وجبة. تعتمد دقة نتائجك على مدى تفصيلك عند وصف طعامك. كلما كنت أكثر دقة (مثل أحجام الحصص والمكونات المحددة)، زادت دقة تتبعنا. الدقة تعتمد على التفاصيل التي تقدمها، لكننا سنهدف دائماً إلى تزويدك بأفضل التقديرات الممكنة بناءً على ما تشاركه.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">كم من الوقت سيستغرق هذا كل يوم؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            تم تصميم CalorAI ليتناسب مع حياتك المزدحمة. تحتاج فقط إلى بضع دقائق للتحقق من أهدافك، وتسجيل وجباتك، والحصول على اقتراحات وجبات سريعة عبر WhatsApp تماماً مثل مراسلة صديق. لا توجد نماذج طويلة أو تطبيقات معقدة، كل شيء سريع وبسيط.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">هل الإعداد صعب؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-t border-gray-100">
+                            ليس على الإطلاق! بمجرد بدء الفترة التجريبية المجانية على الموقع الإلكتروني، ستتلقى رسالة ترحيب على WhatsApp، ويمكنك البدء في الدردشة مع CalorAI على الفور. نوصي أيضاً بتثبيت دردشة CalorAI في الجزء العلوي من WhatsApp لسهولة الوصول إليها لتكون هناك دائماً عندما تحتاج إليها.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">هل يمكنني الاستمرار في تناول أطعمتي المفضلة؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            بالتأكيد! يساعدك CalorAI على ملاءمة الأطعمة التي تحبها في خطتك. سواء كان بيتزا في ليلة الجمعة أو كوباً من العصير، سنوضح لك كيفية موازنة ذلك حتى تتمكن من الاستمتاع دون شعور بالذنب. الأمر كله يتعلق بجعل الأكل الصحي مستداماً وممتعاً.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">ماذا لو كان يومي مزدحماً حقاً؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            لا مشكلة! تم تصميم CalorAI ليتكيف مع يومك. إذا كنت مشغولاً جداً بحيث لا يمكنك تسجيل كل التفاصيل، يمكنك فقط إعطاؤنا تحديثاً سريعاً، مثل "تناولت شطيرة للغداء" أو "تناولت حفنة من المكسرات"، وسنتولى نحن الباقي. ستبقى دائماً على المسار الصحيح، بغض النظر عن مدى انشغال الحياة.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-right focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pl-4">ما الذي يمكنني فعله في تطبيق iOS مقابل WhatsApp؟</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            WhatsApp هو المكان الذي تدردش فيه مع CalorAI وتحصل على التدريب وتسجل الوجبات. يعرض تطبيق iOS لوحة تتبع التقدم، وسجل الوجبات، وعداد الأيام المتتالية (streak)، وتتبع الأهداف - وهو مثالي لتصور رحلتك. كلاهما يعمل معاً بسلاسة.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-support" class="bg-black rounded-3xl p-8 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-orange opacity-20 blur-3xl rounded-full translate-x-10 -translate-y-10"></div>
+            
+            <div class="relative z-10">
+                <div class="w-14 h-14 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-4 border border-gray-700">
+                    <i class="fa-solid fa-headset text-brand-orange text-xl"></i>
+                </div>
+                <h3 class="text-white text-xl font-bold mb-2">ما زلت بحاجة للمساعدة؟</h3>
+                <p class="text-gray-400 text-sm mb-6">فريق الدعم لدينا هنا لمساعدتك.</p>
+                
+                <a href="https://wa.me/15558385094" class="block w-full bg-brand-orange hover:bg-orange-600 text-white font-bold py-4 rounded-full transition-all shadow-lg shadow-orange-900/20 mb-3">
+                    تحدث على WhatsApp
+                </a>
+                <a href="mailto:support@calorai.com" class="text-gray-400 text-sm hover:text-white transition-colors py-2 inline-block">
+                    أرسل لنا بريداً إلكترونياً
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="border-t border-gray-100 py-8 px-6 text-center">
+        <p class="text-gray-700 text-sm mb-4">
+            © 2025 CALORAI. جميع الحقوق محفوظة
+        </p>
+        <div class="flex justify-center gap-4">
+            <a href="https://optin.calorai.ai/privacy-policy" class="text-black hover:text-brand-orange transition-colors text-sm font-medium">سياسة الخصوصية</a>
+            <span class="text-gray-300">•</span>
+            <a href="https://optin.calorai.ai/terms-and-conditions" class="text-black hover:text-brand-orange transition-colors text-sm font-medium">الشروط والأحكام</a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(element) {
+            const item = element.parentElement;
+            const isOpen = item.classList.contains('accordion-open');
+            
+            document.querySelectorAll('.accordion-item').forEach(acc => {
+                acc.classList.remove('accordion-open');
+            });
+            
+            if (!isOpen) {
+                item.classList.add('accordion-open');
+            }
+        }
+    </script>
+</body>
+</html>
