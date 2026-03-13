@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSS ve Destek - CalorAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        window.FontAwesomeConfig = { autoReplaceSvg: 'nest' };
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#FF6B00',
+                            dark: '#111111',
+                            gray: '#F5F5F7',
+                            text: '#1F2937'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            -webkit-font-smoothing: antialiased; 
+        }
+        ::-webkit-scrollbar { 
+            display: none; 
+        }
+        .accordion-content { 
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out; 
+            max-height: 0; 
+            opacity: 0; 
+            overflow: hidden; 
+        }
+        .accordion-open .accordion-content { 
+            max-height: 500px; 
+            opacity: 1; 
+        }
+        .accordion-icon { 
+            transition: transform 0.3s ease; 
+        }
+        .accordion-open .accordion-icon { 
+            transform: rotate(180deg); 
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-text">
+    <header class="border-b border-gray-100 py-4 px-6">
+        <div class="max-w-md mx-auto flex items-center justify-center">
+            <img src="https://images.clickfunnels.com/cdn-cgi/image/width=1000px,fit=scale-down,f=auto,q=5/https://statics.myclickfunnels.com/workspace/vzYWgQ/image/15451094/file/bdabb1ead451f9fae8df8e41a1136dd1.png" alt="CalorAI Logo" class="h-12 w-auto">
+        </div>
+    </header>
+
+    <main class="pt-12 pb-10 px-6 max-w-md mx-auto w-full">
+        <section id="faq-list" class="mb-12">
+            <div class="mb-8 text-center">
+                <h1 class="text-4xl font-bold text-gray-900 mb-3">Sıkça Sorulan Sorular</h1>
+                <p class="text-gray-700 text-sm">Sık kullanılan sorulara hızlı cevaplar</p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">Ücretsiz deneme gerçekten ücretsiz mi? Devam etmek istemiyorsam nasıl iptal ederim?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            Evet, 7 günlük ücretsiz deneme tamamen ücretsizdir! Tüm özelliklere erişim sağlayacaksınız ve hatta deneme süreniz dolmadan bir gün önce WhatsApp üzerinden bir hatırlatma göndereceğiz, böylece size uygun değilse iptal etmeniz çok kolay olacak. İptal etmeniz için size bir bağlantı göndereceğiz. Gizli ücret yok, sürpriz yok!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">CalorAI ne kadar doğru?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            Her öğün için besin değerlerini tahmin etmek amacıyla USDA Gıda Veritabanı ile diğer güvenilir kaynakların bir derlemesini kullanıyoruz. Sonuçlarınızın doğruluğu, yemeğinizi tanımlarken ne kadar ayrıntılı olduğunuza bağlıdır. Ne kadar kesin olursanız (örneğin porsiyon boyutları, belirli içerikler), takibimiz o kadar doğru olacaktır. Sadece verdiğiniz detaylar kadar doğrudur ancak paylaştıklarınıza göre size her zaman mümkün olan en iyi tahminleri vermeyi amaçlayacağız.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">Bu her gün ne kadar vaktimi alacak?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            CalorAI, yoğun hayatınıza uyum sağlayacak şekilde tasarlandı. Hedeflerinizi kontrol etmek, öğünlerinizi kaydetmek ve bir arkadaşınıza mesaj atar gibi WhatsApp üzerinden hızlı öğün önerileri almak için sadece birkaç dakikaya ihtiyacınız var. Uzun formlar veya karmaşık uygulamalar yok, her şey hızlı ve basit.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">Kurulumu zor mu?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            Hiç de değil! Web sitesinde ücretsiz denemenizi başlattığınızda, WhatsApp'ta bir hoş geldiniz mesajı alacaksınız ve hemen CalorAI ile sohbet etmeye başlayabileceksiniz. Ayrıca ihtiyacınız olduğunda her zaman orada olması için CalorAI sohbetini WhatsApp'ınızın en üstüne sabitlemenizi öneririz.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">Sevdiğim yiyecekleri yemeye devam edebilir miyim?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            Kesinlikle! CalorAI, sevdiğiniz yiyecekleri planınıza uydurmanıza yardımcı olur. İster Cuma gecesi pizza ister bir kadeh şarap olsun, suçluluk duymadan keyfini çıkarabilmeniz için bunu nasıl dengeleyeceğinizi size göstereceğiz. Her şey sağlıklı beslenmeyi sürdürülebilir ve eğlenceli hale getirmekle ilgilidir.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">Gerçekten yoğun bir günüm olursa ne olur?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            Hiç sorun değil! CalorAI, gününüze uyum sağlayacak şekilde tasarlandı. Her detayı kaydedemeyecek kadar meşgulseniz, "öğle yemeğinde sandviç yedim" veya "bir avuç fındık yedim" gibi hızlı bir güncelleme yapabilirsiniz; gerisini biz hallederiz. Hayat ne kadar hareketli olursa olsun her zaman yolda kalacaksınız.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 rounded-2xl overflow-hidden accordion-item">
+                    <button class="w-full flex items-center justify-between p-5 bg-white hover:bg-gray-50 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                        <span class="font-semibold text-gray-900 pr-4">iOS uygulamasında ve WhatsApp'ta neler yapabilirim?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 accordion-icon"></i>
+                    </button>
+                    <div class="accordion-content bg-gray-50">
+                        <div class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
+                            WhatsApp, CalorAI ile sohbet ettiğiniz, koçluk aldığınız ve öğünleri kaydettiğiniz yerdir. iOS uygulaması ilerleme panelinizi, öğün geçmişinizi, seri (streak) sayacınızı ve hedef takibinizi gösterir; yolculuğunuzu görselleştirmek için mükemmeldir. İkisi de sorunsuz bir şekilde birlikte çalışır.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-support" class="bg-black rounded-3xl p-8 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-orange opacity-20 blur-3xl rounded-full translate-x-10 -translate-y-10"></div>
+            
+            <div class="relative z-10">
+                <div class="w-14 h-14 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-4 border border-gray-700">
+                    <i class="fa-solid fa-headset text-brand-orange text-xl"></i>
+                </div>
+                <h3 class="text-white text-xl font-bold mb-2">Hala yardıma mı ihtiyacınız var?</h3>
+                <p class="text-gray-400 text-sm mb-6">Destek ekibimiz size yardımcı olmak için burada.</p>
+                
+                <a href="https://wa.me/15558385094" class="block w-full bg-brand-orange hover:bg-orange-600 text-white font-bold py-4 rounded-full transition-all shadow-lg shadow-orange-900/20 mb-3">
+                    WhatsApp'ta Sohbet Edin
+                </a>
+                <a href="mailto:support@calorai.com" class="text-gray-400 text-sm hover:text-white transition-colors py-2 inline-block">
+                    Bize e-posta gönderin
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="border-t border-gray-100 py-8 px-6 text-center">
+        <p class="text-gray-700 text-sm mb-4">
+            © 2025 CALORAI. TÜM HAKLARI SAKLIDIR
+        </p>
+        <div class="flex justify-center gap-4">
+            <a href="https://optin.calorai.ai/privacy-policy" class="text-black hover:text-brand-orange transition-colors text-sm font-medium">Gizlilik Politikası</a>
+            <span class="text-gray-300">•</span>
+            <a href="https://optin.calorai.ai/terms-and-conditions" class="text-black hover:text-brand-orange transition-colors text-sm font-medium">Şartlar ve Koşullar</a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(element) {
+            const item = element.parentElement;
+            const isOpen = item.classList.contains('accordion-open');
+            
+            document.querySelectorAll('.accordion-item').forEach(acc => {
+                acc.classList.remove('accordion-open');
+            });
+            
+            if (!isOpen) {
+                item.classList.add('accordion-open');
+            }
+        }
+    </script>
+</body>
+</html>
